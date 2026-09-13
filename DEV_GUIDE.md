@@ -23,7 +23,7 @@ Kurze Referenz für die Wartung und Weiterentwicklung des ME/CFS Symptom-Tracker
 - **Einstellungen:** `mecfs_settings` (JSON: `reminderEnabled`, `reminderIntervalDays`).
 - **Schriftgröße (Darstellung):** `mecfs_tracker_large_font` (`'1'` = große Schrift, unabhängig von der Auswertungs-App).
 - **Erinnerungs-Zeitstempel:** `mecfs_export_reminder_ts`.
-- Ausführliche Feld-Referenz: siehe [[DATENMODELL]].
+- Ausführliche Feld-Referenz: siehe [DATENMODELL](DATENMODELL).
 
 ## Wo liegt was in `app.js`?
 

@@ -6,11 +6,11 @@ Ein reizarmer, offline-fähiger Tracker zur täglichen Dokumentation von ME/CFS-
 
 ## 📚 Dokumentation
 
-- [[BEDIENUNGSANLEITUNG|Bedienungsanleitung]] — Schritt-für-Schritt-Erklärung aller Tabs, Skalen und der Zeitreise-Funktion, frei von Technik-Jargon.
-- [[FAQ|Häufige Fragen]] — Antworten zu Datensicherheit, Installation, Updates und Export.
-- [[ERLAEUTERUNGEN|Erläuterungen & fachliche Grundlagen]] — Hintergrund zu PEM, der 0–4-Skala, GdB (Österreich) und Quellen (für Ärzt:innen & Fachpersonal).
-- [[DATENMODELL|Datenmodell & Speicherstruktur]] — Referenz aller Felder, Skalen und der CSV-Spalten.
-- [[DEV_GUIDE|Entwickler-Handbuch]] — Projektstruktur, Datenkonventionen, Release-Prozess.
+- [Bedienungsanleitung](BEDIENUNGSANLEITUNG) — Schritt-für-Schritt-Erklärung aller Tabs, Skalen und der Zeitreise-Funktion, frei von Technik-Jargon.
+- [Häufige Fragen](FAQ) — Antworten zu Datensicherheit, Installation, Updates und Export.
+- [Erläuterungen & fachliche Grundlagen](ERLAEUTERUNGEN) — Hintergrund zu PEM, der 0–4-Skala, GdB (Österreich) und Quellen (für Ärzt:innen & Fachpersonal).
+- [Datenmodell & Speicherstruktur](DATENMODELL) — Referenz aller Felder, Skalen und der CSV-Spalten.
+- [Entwickler-Handbuch](DEV_GUIDE) — Projektstruktur, Datenkonventionen, Release-Prozess.
 
 ## ✨ Kernfunktionen
 

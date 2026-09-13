@@ -1,11 +1,11 @@
 **ME/CFS Symptom-Tracker**
 
-- [[Home|Übersicht]]
-- [[BEDIENUNGSANLEITUNG|Bedienungsanleitung]]
-- [[FAQ|Häufige Fragen]]
-- [[ERLAEUTERUNGEN|Erläuterungen]]
-- [[DATENMODELL|Datenmodell]]
-- [[DEV_GUIDE|Entwickler-Handbuch]]
+- [Übersicht](Home)
+- [Bedienungsanleitung](BEDIENUNGSANLEITUNG)
+- [Häufige Fragen](FAQ)
+- [Erläuterungen](ERLAEUTERUNGEN)
+- [Datenmodell](DATENMODELL)
+- [Entwickler-Handbuch](DEV_GUIDE)
 
 **Extern**
 
