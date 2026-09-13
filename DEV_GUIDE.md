@@ -23,7 +23,7 @@ Kurze Referenz für die Wartung und Weiterentwicklung des ME/CFS Symptom-Tracker
 - **Einstellungen:** `mecfs_settings` (JSON: `reminderEnabled`, `reminderIntervalDays`).
 - **Schriftgröße (Darstellung):** `mecfs_tracker_large_font` (`'1'` = große Schrift, unabhängig von der Auswertungs-App).
 - **Erinnerungs-Zeitstempel:** `mecfs_export_reminder_ts`.
-- Ausführliche Feld-Referenz: siehe `DATENMODELL.md`.
+- Ausführliche Feld-Referenz: siehe [[DATENMODELL]].
 
 ## Wo liegt was in `app.js`?
 
@@ -43,7 +43,7 @@ Kurze Referenz für die Wartung und Weiterentwicklung des ME/CFS Symptom-Tracker
 1. HTML-Feld mit eindeutigem `name` im passenden Tab ergänzen.
 2. Key in `EXPORT_COLUMNS` (app.js) eintragen — bestimmt die CSV-Spaltenreihenfolge.
 3. Bei Skalen (0–4): als Radio-Gruppe mit dem `name`-Key anlegen; `collect*` liest sie automatisch über `name`.
-4. Das Feld im Daten-Vertrag mit **ME.CFS.graph** nachziehen (siehe `.clinerules`, Regel 6: `DATENMODELL.md` beider Projekte gemeinsam aktualisieren).
+4. Das Feld im Daten-Vertrag mit **ME.CFS.graph** nachziehen (siehe `.clinerules`, Regel 6: `DATENMODELL.md` im Wiki und bei ME.CFS.graph gemeinsam aktualisieren).
 
 ## Release-Prozess
 
