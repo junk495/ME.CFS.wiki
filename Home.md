@@ -1,30 +1,71 @@
 # ME/CFS Apps
 
 **🌐 Apps:**
-
 - **Tracker:** [https://junk495.github.io/ME.CFS/](https://junk495.github.io/ME.CFS/)
 - **Auswertung (ME.CFS.graph):** [https://junk495.github.io/ME.CFS.graph/](https://junk495.github.io/ME.CFS.graph/)
 
-Zwei offline-fähige, rein lokale Web-Apps für ME/CFS-Betroffene: Der **Symptom-Tracker** erfasst täglich Symptome, Belastung und PEM-Crashes; **ME.CFS.graph** wertet die exportierten Daten grafisch aus (Trend, Heatmap, Crash-Risiko).
+## Worum geht es?
+
+Zwei kostenlose, offline-fähige Web-Apps (PWA) für Menschen mit ME/CFS – entwickelt von Betroffenen für Betroffene:
+
+- **ME/CFS-Symptom-Tracker** erfasst deine täglichen Symptome, Belastung und PEM-Crashes.
+- **ME.CFS.graph** wertet diese Daten grafisch aus (Verlauf, Heatmap, Crash-Risiko).
+
+Beide Apps arbeiten **rein lokal** auf deinem Gerät – es gibt keinen Server, keine Cloud und keine Datenübertragung.
+
+## Warum diese Apps?
+
+Herkömmliche Excel-Tabellen zur Dokumentation (z. B. für GdB-Verfahren in Österreich oder ärztliche Begutachtungen) sind am Smartphone oft unübersichtlich und erfordern mühsames Scrollen. Diese Apps lösen das durch eine strikt vertikale, für Touch-Eingaben optimierte Oberfläche – und nehmen Rücksicht auf deine Energie (Pacing): An schlechten Tagen dauert die Dokumentation nur wenige Sekunden.
+
+## Installation
+
+Keine Installation über einen App-Store nötig – beide Apps sind Progressive Web Apps (PWA):
+
+1. Den Link im Browser öffnen (Chrome, Firefox oder Safari).
+2. Die App „installieren":
+   - **Android (Chrome):** Im Browser-Menü **„App installieren"** wählen.
+   - **iOS (Safari):** Im Teilen-Menü **„Zum Home-Bildschirm"** wählen.
+   - **Desktop (Chrome/Edge):** Auf das Install-Symbol in der Adressleiste klicken.
+3. Danach startet die App über ihr Icon wie eine normale App – offline-fähig.
+
+## Kernfunktionen im Überblick
+
+**Tracker**
+- Pacing-optimierte Eingabe (Minimal / Standard / Messwerte) – an schlechten Tagen nur Sekunden.
+- Auto-Save – kein manuelles Speichern nötig.
+- Zeitreise – Einträge auch nachträglich für vergangene Tage erfassen.
+- Export als CSV (Excel-lesbar) oder JSON (Backup & Import in den Graph).
+
+**Graph**
+- Trend – beliebige Messwerte als Zeitreihe mit persönlicher Baseline.
+- Heatmap – alle Tage × Symptombereiche auf einen Blick.
+- Crash-Risiko – transparente, regelbasierte Ampel (stabil / beobachten / hohes Risiko).
+
+Beide Apps: 100 % lokal, offline-fähig, reizarmes Dark-Design, keine externen Abhängigkeiten.
 
 ## 📚 Dokumentation
 
 ### Gemeinsam
-
 - [Datenmodell](Datenmodell) — Feld-Referenz, Skalen-Richtungen, Export/Import, Risiko-Score.
 - [Erläuterungen](Erlaeuterungen) — ME/CFS, PEM, 0–4-Skala, GdB (Österreich), Risiko-Regelwerk.
 
 ### Tracker
-
 - [Bedienungsanleitung](Bedienungsanleitung-Tracker)
 - [FAQ](FAQ-Tracker)
 - [Dev-Guide](Dev-Guide-Tracker)
 
 ### Graph
-
 - [Bedienungsanleitung](Bedienungsanleitung-Graph)
 - [FAQ](FAQ-Graph)
 - [Dev-Guide](Dev-Guide-Graph)
+
+## Wichtiger medizinischer Hinweis
+
+Beide Apps sind **kein Medizinprodukt** und **kein Diagnoseinstrument**. Sie ersetzen keine ärztliche Diagnose oder Behandlung. Die Crash-Risiko-Einschätzung ist eine Orientierungshilfe, keine Vorhersage.
+
+## Technische Basis (Zusatzinfo)
+
+Beide Apps sind statische Single Page Applications (SPA) auf GitHub Pages: HTML5, reines CSS, Vanilla JavaScript (ES6+), PWA (`manifest.json`, `sw.js`). Diagramme werden mit nativem Canvas gezeichnet – keine Frameworks, keine externen Bibliotheken, 100 % lokal.
 
 ## 🔗 Repositories
 
