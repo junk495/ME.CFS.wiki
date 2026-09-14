@@ -1,15 +1,27 @@
-**ME/CFS Symptom-Tracker**
+**ME/CFS Apps**
 
 - [Übersicht](Home)
-- [Bedienungsanleitung](BEDIENUNGSANLEITUNG)
-- [Häufige Fragen](FAQ)
-- [Erläuterungen](ERLAEUTERUNGEN)
-- [Datenmodell](DATENMODELL)
-- [Entwickler-Handbuch](DEV_GUIDE)
+
+**Gemeinsam**
+
+- [Datenmodell](Datenmodell)
+- [Erläuterungen](Erlaeuterungen)
+
+**Tracker**
+
+- [Bedienungsanleitung](Bedienungsanleitung-Tracker)
+- [FAQ](FAQ-Tracker)
+- [Dev-Guide](Dev-Guide-Tracker)
+
+**Graph**
+
+- [Bedienungsanleitung](Bedienungsanleitung-Graph)
+- [FAQ](FAQ-Graph)
+- [Dev-Guide](Dev-Guide-Graph)
 
 **Extern**
 
-- [Live-App](https://junk495.github.io/ME.CFS/)
-- [Quellcode](https://github.com/junk495/ME.CFS)
-- [Changelog](https://github.com/junk495/ME.CFS/blob/main/CHANGELOG.md)
-- [Lizenz](https://github.com/junk495/ME.CFS/blob/main/LICENSE.md)
+- [Tracker-App](https://junk495.github.io/ME.CFS/)
+- [Graph-App](https://junk495.github.io/ME.CFS.graph/)
+- [Tracker-Repo](https://github.com/junk495/ME.CFS)
+- [Graph-Repo](https://github.com/junk495/ME.CFS.graph)
