@@ -19,7 +19,9 @@ Herkömmliche Excel-Tabellen zur Dokumentation (z. B. für GdB-Verfahren in Öst
 
 ## Installation
 
-Keine Installation über einen App-Store nötig – beide Apps sind Progressive Web Apps (PWA):
+Du kannst beide Apps direkt im Browser nutzen. **Wir empfehlen aber, sie als App zu installieren** (PWA): Sie starten dann über ihr eigenes Icon und laufen offline. Beim Tracker ist die Installation zusätzlich wichtig für die **Datensicherheit** — Browser können lokale Daten bei längerer Nicht-Nutzung löschen (iOS-Safari teils schon nach 7 Tagen, wenn die App **nicht** installiert ist).
+
+Ein App-Store ist dafür **nicht** nötig:
 
 1. Den Link im Browser öffnen (Chrome, Firefox oder Safari).
 2. Die App „installieren":
@@ -27,6 +29,8 @@ Keine Installation über einen App-Store nötig – beide Apps sind Progressive 
    - **iOS (Safari):** Im Teilen-Menü **„Zum Home-Bildschirm"** wählen.
    - **Desktop (Chrome/Edge):** Auf das Install-Symbol in der Adressleiste klicken.
 3. Danach startet die App über ihr Icon wie eine normale App – offline-fähig.
+
+**Wichtig:** Auch als installierte App solltest du regelmäßig **exportieren** — das ist die einzige echte Sicherung deiner Daten.
 
 ## Kernfunktionen im Überblick
 
