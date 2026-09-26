@@ -50,3 +50,11 @@ Ja. Die Ansichten sind für die Smartphone-Nutzung im Hochformat optimiert.
 
 **Kann ich die App über `file://` öffnen?**
 Grundsätzlich ja, Diagramme und Import funktionieren auch über das lokale Dateisystem. Für den vollständigen Offline-Cache (Service Worker) ist jedoch ein Webserver (`localhost` oder GitHub Pages) nötig.
+
+## Arztbericht (PDF)
+
+**Wie erstelle ich eine Zusammenfassung für meinen Arzt?**
+Öffne den Tracker → Export → **„Arztbericht (PDF) erstellen\"**. Die App öffnet sich dann direkt in der Bericht-Ansicht. Dort siehst du die Zusammenfassung (Verlauf, Heatmap, Crash-Risiko, Symptombereiche, PEM-Episoden, Notizen) und kannst sie über **„Drucken / PDF speichern\"** als PDF sichern.
+
+**Warum gibt es dafür keinen eigenen Reiter?**
+Die Bericht-Ansicht wird gezielt aus dem Tracker heraus aufgerufen (über den Link `#report`), damit die Tab-Leiste der App schlank bleibt.

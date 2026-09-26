@@ -6,7 +6,7 @@ Kurze technische Referenz für Wartung und Weiterentwicklung von **ME.CFS.graph*
 
 | Datei | Zweck |
 |---|---|
-| `index.html` | SPA mit vier Ansichten (Trend, Heatmap, Crash-Risiko, Hilfe) |
+| `index.html` | SPA mit vier Tabs (Trend, Heatmap, Crash-Risiko, Hilfe) plus versteckter Bericht-Ansicht (PDF-Arztbericht, über `#report`) |
 | `style.css` | Reines CSS (Dark Theme, Mobile-First, keine Frameworks) |
 | `app.js` | Komplette Logik (Vanilla JS, IIFE) |
 | `core.js` | Reine Hilfsfunktionen (Zahlen-/Datum-/CSV-Parsing) — von `app.js` und `tests.html` genutzt |
@@ -32,9 +32,10 @@ Kurze technische Referenz für Wartung und Weiterentwicklung von **ME.CFS.graph*
 | core.js | `norm`, `parseNumber`, `median`, `mean`, `parseDate`, `parseCSVLine` |
 | Import | `loadRecords`, `handleFile`, `buildDemo` |
 | Navigation | `switchView` |
-| Trend | `renderTrendChips`, `renderRangeChips`, `renderTrend`, `trendPointer`, `visibleRecords`, `rangeLabel`, `isAcuteCrash`, `yRangeFor`, `makeTicks` |
-| Heatmap | `renderHeatmap`, `heatmapPointer`, `colorForScale`, `domainMean` |
-| Risiko | `metricStats`, `computeRisk`, `renderRisk` |
+| Trend | `renderTrendChips`, `renderRangeChips`, `drawTrend`, `renderTrend`, `trendPointer`, `visibleRecords`, `rangeLabel`, `isAcuteCrash`, `yRangeFor`, `makeTicks` |
+| Heatmap | `drawHeatmap`, `renderHeatmap`, `heatmapPointer`, `colorForScale`, `domainMean` |
+| Risiko | `metricStats`, `computeRisk`, `renderRisk`, `riskFactorsHtml`, `riskTableHtml` |
+| PDF-Bericht | `renderReport`, `reportChart`, `domainSummaryHtml`, `pemEpisodesHtml`, `notesHtml`, `escapeHtml`, `hasValue`, `PALETTES`, `REPORT_METRICS` |
 | Canvas-Helfer | `setupCanvas`, `relativeX` |
 
 ## Neues Feld hinzufügen (Checkliste)

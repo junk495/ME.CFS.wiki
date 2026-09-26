@@ -42,6 +42,10 @@ Ja. Die App speichert deine Eingaben automatisch (bei der Eingabe, beim Tab-Wech
 
 Ja. Alle Gesundheitsdaten bleiben auf deinem Gerät. Es findet **keine Übertragung** an externe Server statt. Erst wenn du selbst „Teilen / senden" nutzt, übergibst du die Datei bewusst an eine Ziel-App (z. B. E-Mail oder Cloud).
 
+## Wie gebe ich meine Daten meinem Arzt?
+
+Im Export-Tab tippst du auf **„Arztbericht (PDF) erstellen\"**. Das öffnet die Auswertungs-App mit einer druckbaren Zusammenfassung deiner Daten (Verlauf, Heatmap, Crash-Risiko, Symptombereiche, PEM-Episoden, Notizen). Über **„Drucken / PDF speichern\"** erstellst du eine PDF, die du per E-Mail/Messenger verschicken oder ausdrucken kannst. Auch dabei werden deine Daten ausschließlich lokal verarbeitet — nichts wird hochgeladen.
+
 ## Was bedeutet die 0–4-Skala?
 
 - **0** = Nicht vorhanden

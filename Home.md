@@ -39,11 +39,13 @@ Ein App-Store ist dafür **nicht** nötig:
 - Auto-Save – kein manuelles Speichern nötig.
 - Zeitreise – Einträge auch nachträglich für vergangene Tage erfassen.
 - Export als CSV (Excel-lesbar) oder JSON (Backup & Import in den Graph).
+- Arztbericht (PDF) – druckbare Zusammenfassung für Ärzt:innen.
 
 **Graph**
 - Trend – beliebige Messwerte als Zeitreihe mit persönlicher Baseline.
 - Heatmap – alle Tage × Symptombereiche auf einen Blick.
 - Crash-Risiko – transparente, regelbasierte Ampel (stabil / beobachten / hohes Risiko).
+- Arztbericht – druckbare PDF-Zusammenfassung (aus dem Tracker aufgerufen).
 
 Beide Apps: 100 % lokal, offline-fähig, reizarmes Dark-Design, keine externen Abhängigkeiten.
 

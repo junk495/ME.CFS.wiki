@@ -53,6 +53,10 @@ Zeigt eine **regelbasierte Einschätzung** mit drei Stufen:
 
 Darunter steht, **warum** die App zu dieser Einschätzung kommt (z. B. gestiegene Symptome, hohe Belastung, aktives PEM, erhöhter Ruhepuls oder gesunkene HRV). Das ist als Orientierung gedacht – keine medizinische Vorhersage.
 
+### Arztbericht (PDF)
+
+Über den Tracker (Export → **„Arztbericht (PDF) erstellen\"**) öffnet sich die App mit einer eigenen Bericht-Ansicht (kein eigener Reiter). Sie fasst deine Daten als druckbare Zusammenfassung zusammen: Crash-Risiko, Verlaufs-Diagramme, Heatmap, Symptombereiche, PEM-Episoden und Notizen. Mit **„Drucken / PDF speichern\"** kannst du die Seite als PDF sichern und an deinen Arzt weitergeben.
+
 ## 3. Was bedeuten die Skalen?
 
 * **Alle Skalen 0–4** (Symptome, Belastung, Pacing, Arbeitsfähigkeit, Teilhabe): höher = schlechter/stärker.
