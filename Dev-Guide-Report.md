@@ -24,14 +24,17 @@ Kurze technische Referenz für Wartung und Weiterentwicklung von **ME.CFS.report
 
 | Bereich | Funktionen |
 |---|---|
-| Konstanten | `FIELD_DEFS`, `DOMAINS`, `REPORT_METRICS`, `WORSENING_METRICS`, `LOAD_METRICS`, `OVERLAY_GROUPS`, `RECENT_WINDOW`, `BASELINE_WINDOW`, `PALETTE` |
+| Konstanten | `FIELD_DEFS`, `DOMAINS`, `REPORT_METRICS`, `WORSENING_METRICS`, `LOAD_METRICS`, `OVERLAY_GROUPS`, `RECENT_WINDOW`, `BASELINE_WINDOW`, `PALETTE`, `METRIC_GROUPS`, `state` |
 | Parser | `recordsFromCSV`, `recordsFromJSON`, `normalizeRecords` |
-| Import | `loadRecords`, `updateStatus`, `handleFile`, `loadFromTracker`, `buildDemo` |
+| Import | `loadRecords`, `updateStatus`, `handleFile`, `loadFromTracker`, `buildDemo`, `mulberry32` |
 | Konfiguration | `val`, `secOn`, `getVisibleRecords`, `applyLayout` |
+| Diagramm-Auswahl | `renderDiagramConfig`, `groupedCheckboxList`, `filterPicker`, `toggleVerlauf`, `toggleVergleichMetric`, `addVergleichGroup`, `removeVergleichGroup`, `updateCounts`, `findVergleichGroup`, `matchesSearch` |
 | Diagramme | `drawTrend`, `drawHeatmap`, `drawOverlay`, `colorForScale`, `reportChart` |
 | Skalen/Overlay | `scaleType`, `scaleUnit`, `normRangeFor`, `overlayYValue`, `overlayChartHeight` |
 | Risiko | `metricStats`, `deltaText`, `computeRisk`, `riskFactorsHtml`, `riskTableHtml` |
 | Bericht | `renderPreview`, `domainSummaryHtml`, `pemEpisodesHtml`, `notesHtml`, `escapeHtml`, `hasValue` |
+
+`REPORT_METRICS` und `OVERLAY_GROUPS` sind nur die Startwerte; zur Laufzeit arbeitet die App mit `state.verlauf` / `state.vergleich`.
 
 ## Neues Feld hinzufügen (Checkliste)
 

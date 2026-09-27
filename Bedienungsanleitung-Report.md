@@ -29,12 +29,20 @@ Alles, was du links änderst, aktualisiert sofort die Vorschau rechts.
 Jeder Abschnitt lässt sich einzeln ein-/ausschalten:
 
 * **Crash-Risiko** — regelbasierte Ampel (stabil / beobachten / hohes Risiko) mit Begründung und Kennzahlen.
-* **Verlauf** — Liniendiagramme der Kernwerte (Zustand, Bell, Fatigue, PEM, Belastung …).
-* **Vergleich** — mehrere Messwerte in einem Diagramm übereinander.
+* **Verlauf** — Liniendiagramme der Werte, die du unter „Diagramme" ausgewählt hast.
+* **Vergleich** — mehrere Messwerte in einem Diagramm übereinander (Gruppen unter „Diagramme").
 * **Heatmap** — alle Tage × Symptombereiche.
 * **Symptombereiche** — Mittelwert/Median/Min/Max je Bereich.
 * **PEM-Episoden** — Liste der eingetragenen Crashes.
 * **Notizen/Kontext** — deine täglichen Notizen.
+
+### Diagramme
+
+Hier wählst du aus, **welche Werte** angezeigt werden — praktisch alle erfassten Messwerte stehen zur Verfügung.
+
+* **Verlauf-Werte:** aufklappbares Panel mit Suchfeld und einer nach Bereichen gruppierten Liste. Jeder angehakte Wert bekommt ein eigenes Liniendiagramm im Abschnitt „Verlauf".
+* **Vergleiche:** Du kannst mehrere Vergleichs-Gruppen anlegen („+ Vergleich hinzufügen"), jede mit eigener Wert-Auswahl, und wieder entfernen. Eine Gruppe zeigt alle angehakten Werte **übereinander** in einem Diagramm.
+* Das Suchfeld filtert die Liste sofort (z. B. nach „Schmerz" oder „Puls").
 
 ### Layout
 

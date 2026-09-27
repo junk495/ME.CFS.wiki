@@ -8,6 +8,10 @@ Nein. Die CSV-/JSON-Datei wird ausschließlich lokal in deinem Browser gelesen u
 
 Lade deine Daten (Tracker/CSV/JSON), stelle den Bericht in der Seitenleiste zusammen und klicke auf **„Drucken / PDF"**. Im Druckdialog wählst du „Als PDF speichern" und kannst die Datei per E-Mail/Messenger verschicken oder ausdrucken.
 
+## Wie wähle ich aus, welche Werte in den Diagrammen erscheinen?
+
+Unter **„Diagramme"** in der Seitenleiste. Dort gibt es ein aufklappbares Panel „Verlauf-Werte" (mit Suchfeld und nach Bereichen gruppierter Liste) sowie die Möglichkeit, eigene **Vergleiche** anzulegen. Jeder angehakte Wert erscheint als Diagramm; eine Vergleichs-Gruppe zeichnet alle angehakten Werte übereinander.
+
 ## Was bedeutet „normalisiert" im Vergleichs-Diagramm?
 
 Wenn du Messwerte mit unterschiedlichen Skalen übereinander legst (z. B. Zustand 0–10 und Fatigue 0–4), werden sie zum besseren Vergleich auf **0–100 % ihres jeweiligen Skalenbereichs** umgerechnet. Die Rohwerte gehen dabei verloren — die Legende zeigt deshalb die Original-Skala jedes Werts. Wählst du nur Werte derselben Skala, siehst du die echten Rohwerte.

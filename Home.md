@@ -50,7 +50,7 @@ Ein App-Store ist dafür **nicht** nötig:
 - Arztbericht – druckbare PDF-Zusammenfassung (aus dem Tracker aufgerufen).
 
 **Report**
-- Konfigurierbarer Arztbericht (Abschnitte, Zeitraum, Kopfdaten).
+- Konfigurierbarer Arztbericht (Abschnitte, Zeitraum, Kopfdaten, freie Wert-Auswahl für Diagramme).
 - Vergleichs-Diagramm – mehrere Messwerte übereinander (Hybrid-Skala).
 - PDF-Ausgabe (A4/Letter, Schriftgröße).
 
