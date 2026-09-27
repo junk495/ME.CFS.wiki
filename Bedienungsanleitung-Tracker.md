@@ -141,6 +141,7 @@ Da die App keine Daten ins Internet sendet, bist du der Herr über deine Tabelle
 * **Alle Daten löschen:** Löscht sämtliche Eingaben unwiderruflich von deinem Gerät. (Nutze dies nur, wenn du deine Daten vorher sicher exportiert hast!)
 * **In ME.CFS.graph auswerten:** Öffnet die Auswertungs-App (Verlauf, Heatmap, Crash-Risiko). Nutze beide Apps im selben Browser — deine Daten werden dann per Tipp übernommen.
 * **Arztbericht (PDF) erstellen:** Öffnet die Auswertungs-App direkt in der Bericht-Ansicht und erstellt eine übersichtliche, druckbare PDF-Zusammenfassung deiner Daten für den Arzt (Verlauf, Heatmap, Crash-Risiko, Symptombereiche, PEM-Episoden, Notizen). Deine Daten werden dafür direkt aus diesem Gerät übernommen — nichts wird hochgeladen.
+* **In ME.CFS.report öffnen (Ausführlicher Bericht):** Öffnet das Auswertungs-Tool für PC/Laptop/Tablet, in dem du Abschnitte, Zeitraum und Diagramme frei konfigurierst. Die Daten werden direkt aus diesem Gerät übernommen — nichts wird hochgeladen.
 
 ### Daten wiederherstellen (Import)
 

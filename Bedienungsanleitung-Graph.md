@@ -57,6 +57,8 @@ Darunter steht, **warum** die App zu dieser Einschätzung kommt (z. B. gestiegen
 
 Über den Tracker (Export → **„Arztbericht (PDF) erstellen\"**) öffnet sich die App mit einer eigenen Bericht-Ansicht (kein eigener Reiter). Sie fasst deine Daten als druckbare Zusammenfassung zusammen: Crash-Risiko, Verlaufs-Diagramme, Heatmap, Symptombereiche, PEM-Episoden und Notizen. Mit **„Drucken / PDF speichern\"** kannst du die Seite als PDF sichern und an deinen Arzt weitergeben.
 
+Für einen **ausführlichen Bericht** (alle Werte, eigene Diagramme, freie Abschnitts-Auswahl) öffne das Tool **ME.CFS.report** — erreichbar über die Hilfe-Ansicht oder über den Link im Schnell-Bericht.
+
 ## 3. Was bedeuten die Skalen?
 
 * **Alle Skalen 0–4** (Symptome, Belastung, Pacing, Arbeitsfähigkeit, Teilhabe): höher = schlechter/stärker.
