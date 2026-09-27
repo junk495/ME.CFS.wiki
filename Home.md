@@ -3,15 +3,17 @@
 **🌐 Apps:**
 - **Tracker:** [https://junk495.github.io/ME.CFS/](https://junk495.github.io/ME.CFS/)
 - **Auswertung (ME.CFS.graph):** [https://junk495.github.io/ME.CFS.graph/](https://junk495.github.io/ME.CFS.graph/)
+- **Bericht (ME.CFS.report):** [https://junk495.github.io/ME.CFS.report/](https://junk495.github.io/ME.CFS.report/)
 
 ## Worum geht es?
 
-Zwei kostenlose, offline-fähige Web-Apps (PWA) für Menschen mit ME/CFS – entwickelt von Betroffenen für Betroffene:
+Drei kostenlose, lokal laufende Web-Apps für Menschen mit ME/CFS – entwickelt von Betroffenen für Betroffene:
 
 - **ME/CFS-Symptom-Tracker** erfasst deine täglichen Symptome, Belastung und PEM-Crashes.
 - **ME.CFS.graph** wertet diese Daten grafisch aus (Verlauf, Heatmap, Crash-Risiko).
+- **ME.CFS.report** erstellt daraus einen konfigurierbaren Arztbericht (PDF) für PC/Laptop/Tablet.
 
-Beide Apps arbeiten **rein lokal** auf deinem Gerät – es gibt keinen Server, keine Cloud und keine Datenübertragung.
+Alle Apps arbeiten **rein lokal** auf deinem Gerät – es gibt keinen Server, keine Cloud und keine Datenübertragung.
 
 ## Warum diese Apps?
 
@@ -47,7 +49,12 @@ Ein App-Store ist dafür **nicht** nötig:
 - Crash-Risiko – transparente, regelbasierte Ampel (stabil / beobachten / hohes Risiko).
 - Arztbericht – druckbare PDF-Zusammenfassung (aus dem Tracker aufgerufen).
 
-Beide Apps: 100 % lokal, offline-fähig, reizarmes Dark-Design, keine externen Abhängigkeiten.
+**Report**
+- Konfigurierbarer Arztbericht (Abschnitte, Zeitraum, Kopfdaten).
+- Vergleichs-Diagramm – mehrere Messwerte übereinander (Hybrid-Skala).
+- PDF-Ausgabe (A4/Letter, Schriftgröße).
+
+Alle Apps: 100 % lokal, keine externen Abhängigkeiten. Tracker und Graph sind offline-fähig (PWA); ME.CFS.report ist ein Online-Werkzeug für den Schreibtisch.
 
 ## 📚 Dokumentation
 
@@ -65,15 +72,21 @@ Beide Apps: 100 % lokal, offline-fähig, reizarmes Dark-Design, keine externen A
 - [FAQ](FAQ-Graph)
 - [Dev-Guide](Dev-Guide-Graph)
 
+### Report
+- [Bedienungsanleitung](Bedienungsanleitung-Report)
+- [FAQ](FAQ-Report)
+- [Dev-Guide](Dev-Guide-Report)
+
 ## Wichtiger medizinischer Hinweis
 
-Beide Apps sind **kein Medizinprodukt** und **kein Diagnoseinstrument**. Sie ersetzen keine ärztliche Diagnose oder Behandlung. Die Crash-Risiko-Einschätzung ist eine Orientierungshilfe, keine Vorhersage.
+Alle Apps sind **kein Medizinprodukt** und **kein Diagnoseinstrument**. Sie ersetzen keine ärztliche Diagnose oder Behandlung. Die Crash-Risiko-Einschätzung ist eine Orientierungshilfe, keine Vorhersage.
 
 ## Technische Basis (Zusatzinfo)
 
-Beide Apps sind statische Single Page Applications (SPA) auf GitHub Pages: HTML5, reines CSS, Vanilla JavaScript (ES6+), PWA (`manifest.json`, `sw.js`). Diagramme werden mit nativem Canvas gezeichnet – keine Frameworks, keine externen Bibliotheken, 100 % lokal.
+Alle Apps sind statische Single Page Applications (SPA) auf GitHub Pages: HTML5, reines CSS, Vanilla JavaScript (ES6+). Tracker und Graph als PWA (`manifest.json`, `sw.js`), ME.CFS.report bewusst ohne PWA. Diagramme werden mit nativem Canvas gezeichnet – keine Frameworks, keine externen Bibliotheken, 100 % lokal.
 
 ## 🔗 Repositories
 
 - **Tracker:** [junk495/ME.CFS](https://github.com/junk495/ME.CFS) — Changelog & Lizenz im Repo.
 - **Graph:** [junk495/ME.CFS.graph](https://github.com/junk495/ME.CFS.graph) — Changelog & Lizenz im Repo.
+- **Report:** [junk495/ME.CFS.report](https://github.com/junk495/ME.CFS.report) — Changelog & Lizenz im Repo.
